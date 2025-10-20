@@ -6,4 +6,4 @@ function selectId(i){return document.getElementById(i)}
 
 
 log('index.js')
-log('version3 ')
+log('version13 ')

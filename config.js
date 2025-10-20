@@ -6,4 +6,4 @@ function selectId(i){return document.getElementById(i)}
 
 
 log('conifg.js')
-log('version3')
+log('version13')
